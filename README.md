@@ -73,7 +73,7 @@ https://cdn.jsdelivr.net/gh/zhixiaotx/pyjuhe@main/tvbox.json
 
 ## ⭐ Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=zxsla/pyjuhe&type=Date)](https://star-history.com/#zhixisotx/pyjuhe&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=zhixiaotx/pyjuhe&type=Date)](https://star-history.com/#zhixisotx/pyjuhe&Date)
 
 ## ⚠️ 免责声明
 
