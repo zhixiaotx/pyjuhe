@@ -26,7 +26,25 @@ https://cdn.jsdelivr.net/gh/zhixiaotx/pyjuhe@main/tvbox.json
 > `https://gh-proxy.com/https://raw.githubusercontent.com/zhixiaotx/pyjuhe/main/tvbox.json`
 > `https://gh-proxy.org/https://raw.githubusercontent.com/zhixiaotx/pyjuhe/main/tvbox.json`
 
-
+代理:
+https://gh-proxy.com/
+https://ghfast.top/
+https://ghproxy.net/
+https://github.moeyy.xyz/
+https://ghproxy.cc/ 
+https://gh-proxy.org/
+https://v4.gh-proxy.org/
+https://cdn.gh-proxy.org/
+https://ghproxy.site/
+https://gh.llkk.cc/
+https://gh.ddlc.top/
+https://gh.jasonzeng.dev/
+https://ghps.cc/
+https://ghproxy.link/ （此为导航站，点击后查看它当前实测可用的具体域名）
+https://z1.gh-proxy.cn/
+https://eo.gh-proxy.cn/
+https://cf.gh-proxy.cn/ 
+https://mirror.ghproxy.com/ （原 ghproxy.com 已失效，此为其二级域名替代
 
 ---
 
