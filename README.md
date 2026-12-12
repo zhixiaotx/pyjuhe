@@ -6,8 +6,8 @@
 
 **TVBox Python 源聚合仓库 · 精选 131 个优质站点**
 
-[![TVBox](https://img.shields.io/badge/TVBox-py%E6%BA%90-blueviolet)](https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@main/tvbox.json)
-[![Sources](https://img.shields.io/badge/%E6%BA%90%E6%95%B0-131-brightgreen)](https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@main/tvbox.json)
+[![TVBox](https://img.shields.io/badge/TVBox-py%E6%BA%90-blueviolet)](https://cdn.jsdelivr.net/gh/zhixiaotx/pyjuhe@main/tvbox.json)
+[![Sources](https://img.shields.io/badge/%E6%BA%90%E6%95%B0-131-brightgreen)](https://cdn.jsdelivr.net/gh/zhixiaotx/pyjuhe@main/tvbox.json)
 [![Updated](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--10--16-orange)]()
 
 </div>
@@ -19,11 +19,14 @@
 在 TVBox / 影视仓 / OK影视 的订阅设置中填入：
 
 ```
-https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@main/tvbox.json
+https://cdn.jsdelivr.net/gh/zhixiaotx/pyjuhe@main/tvbox.json
 ```
 
 > 国内线路卡顿时可换 raw 地址：
-> `https://raw.githubusercontent.com/zxsla/pyjuhe/main/tvbox.json`
+> `https://gh-proxy.com/https://raw.githubusercontent.com/zhixiaotx/pyjuhe/main/tvbox.json`
+> `https://gh-proxy.org/https://raw.githubusercontent.com/zhixiaotx/pyjuhe/main/tvbox.json`
+
+
 
 ---
 
@@ -52,7 +55,7 @@ https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@main/tvbox.json
 
 ## ⭐ Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=zxsla/pyjuhe&type=Date)](https://star-history.com/#zxsla/pyjuhe&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=zxsla/pyjuhe&type=Date)](https://star-history.com/#zhixisotx/pyjuhe&Date)
 
 ## ⚠️ 免责声明
 
@@ -63,6 +66,6 @@ https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@main/tvbox.json
 
 <div align="center">
 
-*Made with ✨ by zxsla*
+*Made with ✨ by zhixiaotx*
 
 </div>
